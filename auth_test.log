@@ -1,0 +1,40 @@
+Jun 10 08:59:01 server sshd[900]: Accepted password for alon from 192.168.1.12 port 53122 ssh2
+Jun 10 09:00:11 server sshd[901]: Failed password for root from 185.220.101.5 port 44211 ssh2
+Jun 10 09:00:13 server sshd[902]: Failed password for admin from 185.220.101.5 port 44212 ssh2
+Jun 10 09:00:15 server sshd[903]: Failed password for test from 185.220.101.5 port 44213 ssh2
+Jun 10 09:00:17 server sshd[904]: Failed password for invalid user oracle from 45.83.64.12 port 51211 ssh2
+Jun 10 09:00:18 server sshd[905]: Failed password for invalid user postgres from 45.83.64.12 port 51212 ssh2
+Jun 10 09:00:19 server sshd[906]: Failed password for invalid user ftp from 45.83.64.12 port 51213 ssh2
+Jun 10 09:00:22 server sshd[907]: Failed password for root from 185.220.101.5 port 44214 ssh2
+Jun 10 09:00:25 server sshd[908]: Failed password for root from 198.51.100.22 port 60111 ssh2
+Jun 10 09:00:27 server sshd[909]: Failed password for admin from 198.51.100.22 port 60112 ssh2
+Jun 10 09:00:29 server sshd[910]: Failed password for invalid user backup from 198.51.100.22 port 60113 ssh2
+Jun 10 09:00:31 server sshd[911]: Failed password for root from 203.0.113.77 port 40111 ssh2
+Jun 10 09:00:33 server sshd[912]: Failed password for invalid user git from 203.0.113.77 port 40112 ssh2
+Jun 10 09:00:35 server sshd[913]: Failed password for invalid user mongodb from 203.0.113.77 port 40113 ssh2
+Jun 10 09:01:01 server sshd[914]: Accepted password for devuser from 192.168.1.45 port 52222 ssh2
+Jun 10 09:01:05 server sshd[915]: Failed password for root from 45.83.64.12 port 51220 ssh2
+Jun 10 09:01:07 server sshd[916]: Failed password for admin from 45.83.64.12 port 51221 ssh2
+Jun 10 09:01:09 server sshd[917]: Failed password for invalid user ftp from 45.83.64.12 port 51222 ssh2
+Jun 10 09:01:11 server sshd[918]: Failed password for invalid user oracle from 45.83.64.12 port 51223 ssh2
+Jun 10 09:01:14 server sshd[919]: Failed password for root from 185.220.101.5 port 44230 ssh2
+Jun 10 09:01:16 server sshd[920]: Failed password for root from 185.220.101.5 port 44231 ssh2
+Jun 10 09:01:18 server sshd[921]: Failed password for root from 185.220.101.5 port 44232 ssh2
+Jun 10 09:01:21 server sshd[922]: Failed password for invalid user ftp from 203.0.113.77 port 40120 ssh2
+Jun 10 09:01:23 server sshd[923]: Failed password for invalid user oracle from 203.0.113.77 port 40121 ssh2
+Jun 10 09:01:25 server sshd[924]: Failed password for invalid user postgres from 203.0.113.77 port 40122 ssh2
+Jun 10 09:01:27 server sshd[925]: Failed password for root from 198.51.100.22 port 60120 ssh2
+Jun 10 09:01:29 server sshd[926]: Failed password for root from 198.51.100.22 port 60121 ssh2
+Jun 10 09:01:31 server sshd[927]: Failed password for invalid user backup from 198.51.100.22 port 60122 ssh2
+Jun 10 09:01:33 server sshd[928]: Failed password for invalid user admin from 198.51.100.22 port 60123 ssh2
+Jun 10 09:02:01 server sshd[930]: Accepted password for analyst from 10.0.0.8 port 60122 ssh2
+Jun 10 09:02:05 server sshd[931]: Failed password for root from 45.83.64.12 port 51240 ssh2
+Jun 10 09:02:07 server sshd[932]: Failed password for root from 45.83.64.12 port 51241 ssh2
+Jun 10 09:02:09 server sshd[933]: Failed password for invalid user mysql from 45.83.64.12 port 51242 ssh2
+Jun 10 09:02:11 server sshd[934]: Failed password for invalid user oracle from 45.83.64.12 port 51243 ssh2
+Jun 10 09:02:15 server sshd[935]: Failed password for root from 185.220.101.5 port 44250 ssh2
+Jun 10 09:02:17 server sshd[936]: Failed password for admin from 185.220.101.5 port 44251 ssh2
+Jun 10 09:02:19 server sshd[937]: Failed password for test from 185.220.101.5 port 44252 ssh2
+Jun 10 09:02:22 server sshd[938]: Failed password for invalid user ftp from 203.0.113.77 port 40130 ssh2
+Jun 10 09:02:24 server sshd[939]: Failed password for invalid user oracle from 203.0.113.77 port 40131 ssh2
+Jun 10 09:02:26 server sshd[940]: Failed password for invalid user git from 203.0.113.77 port 40132 ssh2
